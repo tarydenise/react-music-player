@@ -1,70 +1,87 @@
-# Getting Started with Create React App
+# Overview
 
-This project was bootstrapped with [Create React App](https://github.com/facebook/create-react-app).
+As a software engineer, I wanted to strengthen my understanding of modern web application frameworks and how they handle dynamic, interactive user interfaces. For this project, I built a music player web app using React. The app allows users to browse a library of tracks, select a song, and control playback through a clean, responsive interface.
 
-## Available Scripts
+To run the app locally, open a terminal in the project folder and start the development server:
 
-In the project directory, you can run:
+Code
 
-### `npm start`
+```
+npm start
+```
 
-Runs the app in the development mode.\
-Open [http://localhost:3000](http://localhost:3000) to view it in your browser.
+Then open the app in your browser at:
 
-The page will reload when you make changes.\
-You may also see any lint errors in the console.
+Code
 
-### `npm test`
+```
+http://localhost:3000
+```
 
-Launches the test runner in the interactive watch mode.\
-See the section about [running tests](https://facebook.github.io/create-react-app/docs/running-tests) for more information.
+My purpose in writing this software was to learn how React manages state, routing, and component‑based UI updates. I also wanted to practice building multiple dynamic pages and handling user interactions in a single‑page application.
 
-### `npm run build`
+[Software Demo Video](https://youtube.link.goes.here/?utm_source=copilot.com "youtube.link.goes.here")
 
-Builds the app for production to the `build` folder.\
-It correctly bundles React in production mode and optimizes the build for the best performance.
+# Web Pages
 
-The build is minified and the filenames include the hashes.\
-Your app is ready to be deployed!
+### **Now Playing Page (** `/`**)**
 
-See the section about [deployment](https://facebook.github.io/create-react-app/docs/deployment) for more information.
+This page displays the currently selected track, including its title, artist, and duration.
+It includes interactive controls:
 
-### `npm run eject`
+* Play / Pause
+* Next track
+* Previous track
 
-**Note: this is a one-way operation. Once you `eject`, you can't go back!**
+The content updates dynamically based on user actions and React state.
 
-If you aren't satisfied with the build tool and configuration choices, you can `eject` at any time. This command will remove the single build dependency from your project.
+### **Library Page (** `/library`**)**
 
-Instead, it will copy all the configuration files and the transitive dependencies (webpack, Babel, ESLint, etc) right into your project so you have full control over them. All of the commands except `eject` will still work, but they will point to the copied scripts so you can tweak them. At this point you're on your own.
+This page shows a dynamically generated list of all available tracks.
+Users can:
 
-You don't have to ever use `eject`. The curated feature set is suitable for small and middle deployments, and you shouldn't feel obligated to use this feature. However we understand that this tool wouldn't be useful if you couldn't customize it when you are ready for it.
+* Click a track to load it into the player
+* See which track is currently active
+* Navigate back to Now Playing
 
-## Learn More
+### **About Page (** `/about`**)**
 
-You can learn more in the [Create React App documentation](https://facebook.github.io/create-react-app/docs/getting-started).
+This page fulfills the stretch challenge by serving as a  **third dynamically generated page** .
+It displays:
 
-To learn React, check out the [React documentation](https://reactjs.org/).
+* The total number of tracks in the library
+* The current date
+* A description of the app’s purpose
 
-### Code Splitting
+Navigation between pages is handled through React Router links in the top navigation bar.
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/code-splitting](https://facebook.github.io/create-react-app/docs/code-splitting)
+# Development Environment
 
-### Analyzing the Bundle Size
+### **Tools Used**
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/analyzing-the-bundle-size](https://facebook.github.io/create-react-app/docs/analyzing-the-bundle-size)
+* Visual Studio Code
+* Node.js & npm
+* React development server
+* Git & GitHub
 
-### Making a Progressive Web App
+### **Languages & Libraries**
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/making-a-progressive-web-app](https://facebook.github.io/create-react-app/docs/making-a-progressive-web-app)
+* JavaScript (ES6+)
+* React
+* React Router
+* CSS
 
-### Advanced Configuration
+# Useful Websites
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/advanced-configuration](https://facebook.github.io/create-react-app/docs/advanced-configuration)
+* [React Documentation](https://react.dev/?utm_source=copilot.com "react.dev")
+* [React Router Documentation](https://reactrouter.com/?utm_source=copilot.com "reactrouter.com")
+* MDN JavaScript Reference [(developer.mozilla.org in Bing)](https://www.bing.com/search?q=%22https%3A%2F%2Fdeveloper.mozilla.org%2Fen-US%2Fdocs%2FWeb%2FJavaScript%22&utm_source=copilot.com "www.bing.com")
+* W3Schools HTML Audio [(w3schools.com in Bing)](https://www.bing.com/search?q=%22https%3A%2F%2Fwww.w3schools.com%2Ftags%2Ftag_audio.asp%22&utm_source=copilot.com "www.bing.com")
 
-### Deployment
+# Future Work
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/deployment](https://facebook.github.io/create-react-app/docs/deployment)
-
-### `npm run build` fails to minify
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify](https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify)
+* Add playlists or favorites
+* Add a progress bar and scrubbing
+* Add volume control
+* Integrate a real database (e.g., Firebase)
+* Add animations and transitions
